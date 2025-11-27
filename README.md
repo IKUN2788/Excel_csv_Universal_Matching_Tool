@@ -1,3 +1,8 @@
+<img width="802" height="789" alt="image" src="https://github.com/user-attachments/assets/9b69f237-3bd7-441e-a93c-a0abac85f549" />
+
+<img width="802" height="789" alt="image" src="https://github.com/user-attachments/assets/6907199b-9a6e-41fa-8575-08321e220f21" />
+
+
 # Excel/CSV 通用匹配与转换工具
 
 这是一个基于 Python 和 PyQt5 开发的桌面工具套件，旨在解决办公场景中常见的 Excel/CSV 数据转换与匹配问题。
